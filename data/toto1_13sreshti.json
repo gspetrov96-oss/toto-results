@@ -1,12 +1,12 @@
 {
   "game": "13t1",
-  "title": "Тираж 93 - 26.11.2026",
+  "title": "Тираж 94 - 29.11.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "2",
@@ -14,7 +14,7 @@
         },
         {
           "match": "3",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "4",
@@ -22,11 +22,11 @@
         },
         {
           "match": "5",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "6",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "7",
@@ -38,11 +38,11 @@
         },
         {
           "match": "9",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "10",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "11",
@@ -50,14 +50,14 @@
         },
         {
           "match": "12",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "13",
-          "result": "x"
+          "result": "2"
         }
       ],
-      "jackpot": "8 252.48 euro",
+      "jackpot": "10 304.50 euro",
       "winnings": [
         {
           "label": "13 срещи",
@@ -67,28 +67,28 @@
         },
         {
           "label": "12 срещи",
-          "count": "17",
-          "amount": "74.80 euro",
-          "total": "1 271.60 euro"
+          "count": "2",
+          "amount": "1 026.00 euro",
+          "total": "2 052.00 euro"
         },
         {
           "label": "11 срещи",
-          "count": "210",
-          "amount": "7.60 euro",
-          "total": "1 596.00 euro"
+          "count": "31",
+          "amount": "82.70 euro",
+          "total": "2 563.70 euro"
         },
         {
           "label": "10 срещи",
-          "count": "1204",
-          "amount": "1.90 euro",
-          "total": "2 287.60 euro"
+          "count": "223",
+          "amount": "16.10 euro",
+          "total": "3 590.30 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1796004506,
-  "draw": 93,
-  "draw_date": "2026-11-26",
+  "fetched": 1796057730,
+  "draw": 94,
+  "draw_date": "2026-11-29",
   "source_url": "https://info.toto.bg/results/13t1"
 }

@@ -1,12 +1,12 @@
 {
   "game": "12t1",
-  "title": "Тираж 92 - 22.11.2026",
+  "title": "Тираж 94 - 29.11.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "2",
@@ -14,11 +14,11 @@
         },
         {
           "match": "3",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "4",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "5",
@@ -26,7 +26,7 @@
         },
         {
           "match": "6",
-          "result": "x"
+          "result": "2"
         },
         {
           "match": "7",
@@ -34,7 +34,7 @@
         },
         {
           "match": "8",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "9",
@@ -42,7 +42,7 @@
         },
         {
           "match": "10",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "11",
@@ -53,7 +53,7 @@
           "result": "2"
         }
       ],
-      "jackpot": "1 230.53 euro",
+      "jackpot": "1 597.83 euro",
       "winnings": [
         {
           "label": "12 срещи",
@@ -63,16 +63,16 @@
         },
         {
           "label": "11 срещи",
-          "count": "4",
-          "amount": "83.00 euro",
-          "total": "332.00 euro"
+          "count": "2",
+          "amount": "183.70 euro",
+          "total": "367.40 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1796004510,
-  "draw": 92,
-  "draw_date": "2026-11-22",
+  "fetched": 1796057732,
+  "draw": 94,
+  "draw_date": "2026-11-29",
   "source_url": "https://info.toto.bg/results/12t1"
 }
