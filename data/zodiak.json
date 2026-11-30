@@ -1,14 +1,14 @@
 {
   "game": "zodiak",
-  "title": "Тираж 93 - 26.11.2026",
+  "title": "Тираж 94 - 29.11.2026",
   "drawings": [
     {
       "numbers": [
-        "6",
-        "21",
-        "29",
-        "31",
-        "39"
+        "11",
+        "32",
+        "33",
+        "38",
+        "42"
       ],
       "zodia": "7",
       "jackpot": "1 500 000.00 euro",
@@ -27,58 +27,58 @@
         },
         {
           "label": "4 числа + 1 зодия",
-          "count": "2",
-          "amount": "3 000.00 euro",
-          "total": "6 000.00 euro"
+          "count": "0",
+          "amount": "0.00 euro",
+          "total": "0.00 euro"
         },
         {
           "label": "4 числа",
-          "count": "5",
+          "count": "4",
           "amount": "300.00 euro",
-          "total": "1 500.00 euro"
+          "total": "1 200.00 euro"
         },
         {
           "label": "3 числа + 1 зодия",
-          "count": "28",
+          "count": "18",
           "amount": "60.00 euro",
-          "total": "1 680.00 euro"
+          "total": "1 080.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "271",
+          "count": "312",
           "amount": "6.00 euro",
-          "total": "1 626.00 euro"
+          "total": "1 872.00 euro"
         },
         {
           "label": "2 числа + зодия",
-          "count": "414",
+          "count": "399",
           "amount": "3.00 euro",
-          "total": "1 242.00 euro"
+          "total": "1 197.00 euro"
         },
         {
           "label": "1 число + зодия",
-          "count": "2397",
+          "count": "2121",
           "amount": "1.00 euro",
-          "total": "2 397.00 euro"
+          "total": "2 121.00 euro"
         },
         {
           "label": "2 числа",
-          "count": "4369",
+          "count": "4376",
           "amount": "0.50 euro",
-          "total": "2 184.50 euro"
+          "total": "2 188.00 euro"
         },
         {
           "label": "1 зодия",
-          "count": "4150",
+          "count": "4141",
           "amount": "0.60 euro",
-          "total": "2 490.00 euro"
+          "total": "2 484.60 euro"
         }
       ],
       "type": "zodiak"
     }
   ],
-  "fetched": 1795814478,
-  "draw": 93,
-  "draw_date": "2026-11-26",
+  "fetched": 1795999103,
+  "draw": 94,
+  "draw_date": "2026-11-29",
   "source_url": "https://info.toto.bg/results/zodiak"
 }

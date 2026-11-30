@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 93 - 26.11.2026",
+  "title": "Тираж 94 - 29.11.2026",
   "drawings": [
     {
       "numbers": [
+        "6",
         "9",
-        "0",
-        "0"
+        "9"
       ],
       "positions": [
-        "1",
-        "6",
-        "7"
+        "4",
+        "8",
+        "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "6",
-          "amount": "6 186.90 euro",
-          "total": "37 121.40 euro"
+          "count": "3",
+          "amount": "12 317.50 euro",
+          "total": "36 952.50 euro"
         },
         {
           "label": "2 числа",
-          "count": "1731",
-          "amount": "21.50 euro",
-          "total": "37 216.50 euro"
+          "count": "1098",
+          "amount": "33.70 euro",
+          "total": "37 002.60 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1795814473,
-  "draw": 93,
-  "draw_date": "2026-11-26",
+  "fetched": 1795999098,
+  "draw": 94,
+  "draw_date": "2026-11-29",
   "source_url": "https://info.toto.bg/results/joker"
 }
