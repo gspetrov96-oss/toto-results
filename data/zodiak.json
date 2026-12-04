@@ -1,16 +1,16 @@
 {
   "game": "zodiak",
-  "title": "Тираж 94 - 29.11.2026",
+  "title": "Тираж 95 - 03.12.2026",
   "drawings": [
     {
       "numbers": [
-        "11",
-        "32",
-        "33",
-        "38",
-        "42"
+        "8",
+        "23",
+        "24",
+        "27",
+        "28"
       ],
-      "zodia": "7",
+      "zodia": "10",
       "jackpot": "1 500 000.00 euro",
       "winnings": [
         {
@@ -33,52 +33,52 @@
         },
         {
           "label": "4 числа",
-          "count": "4",
+          "count": "3",
           "amount": "300.00 euro",
-          "total": "1 200.00 euro"
+          "total": "900.00 euro"
         },
         {
           "label": "3 числа + 1 зодия",
-          "count": "18",
+          "count": "37",
           "amount": "60.00 euro",
-          "total": "1 080.00 euro"
+          "total": "2 220.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "312",
+          "count": "497",
           "amount": "6.00 euro",
-          "total": "1 872.00 euro"
+          "total": "2 982.00 euro"
         },
         {
           "label": "2 числа + зодия",
-          "count": "399",
+          "count": "564",
           "amount": "3.00 euro",
-          "total": "1 197.00 euro"
+          "total": "1 692.00 euro"
         },
         {
           "label": "1 число + зодия",
-          "count": "2121",
+          "count": "2543",
           "amount": "1.00 euro",
-          "total": "2 121.00 euro"
+          "total": "2 543.00 euro"
         },
         {
           "label": "2 числа",
-          "count": "4376",
+          "count": "6293",
           "amount": "0.50 euro",
-          "total": "2 188.00 euro"
+          "total": "3 146.50 euro"
         },
         {
           "label": "1 зодия",
-          "count": "4141",
+          "count": "3281",
           "amount": "0.60 euro",
-          "total": "2 484.60 euro"
+          "total": "1 968.60 euro"
         }
       ],
       "type": "zodiak"
     }
   ],
-  "fetched": 1796091194,
-  "draw": 94,
-  "draw_date": "2026-11-29",
+  "fetched": 1796377675,
+  "draw": 95,
+  "draw_date": "2026-12-03",
   "source_url": "https://info.toto.bg/results/zodiak"
 }

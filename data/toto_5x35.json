@@ -1,72 +1,72 @@
 {
   "game": "5x35",
-  "title": "Тираж 94 - 29.11.2026",
+  "title": "Тираж 95 - 03.12.2026",
   "drawings": [
     {
       "numbers": [
-        "4",
-        "6",
-        "7",
-        "15",
-        "18"
+        "11",
+        "12",
+        "13",
+        "16",
+        "28"
       ],
       "jackpot": "Няма",
       "winnings": [
         {
           "label": "5 числа",
-          "count": "1",
-          "amount": "24 494.60 euro",
-          "total": "24 494.60 euro"
+          "count": "0",
+          "amount": "0.00 euro",
+          "total": "0.00 euro"
         },
         {
           "label": "4 числа",
-          "count": "279",
-          "amount": "114.50 euro",
-          "total": "31 945.50 euro"
+          "count": "230",
+          "amount": "180.10 euro",
+          "total": "41 423.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "8793",
-          "amount": "5.70 euro",
-          "total": "50 120.10 euro"
+          "count": "8138",
+          "amount": "7.20 euro",
+          "total": "58 593.60 euro"
         }
       ],
       "type": "standard"
     },
     {
       "numbers": [
-        "2",
+        "3",
         "4",
-        "19",
-        "31",
-        "32"
+        "27",
+        "28",
+        "35"
       ],
       "jackpot": "Няма",
       "winnings": [
         {
           "label": "5 числа",
-          "count": "2",
-          "amount": "12 247.30 euro",
-          "total": "24 494.60 euro"
+          "count": "1",
+          "amount": "22 959.30 euro",
+          "total": "22 959.30 euro"
         },
         {
           "label": "4 числа",
-          "count": "282",
-          "amount": "113.30 euro",
-          "total": "31 950.60 euro"
+          "count": "177",
+          "amount": "169.20 euro",
+          "total": "29 948.40 euro"
         },
         {
           "label": "3 числа",
-          "count": "8556",
-          "amount": "5.90 euro",
-          "total": "50 480.40 euro"
+          "count": "7253",
+          "amount": "6.50 euro",
+          "total": "47 144.50 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1796091187,
-  "draw": 94,
-  "draw_date": "2026-11-29",
+  "fetched": 1796377668,
+  "draw": 95,
+  "draw_date": "2026-12-03",
   "source_url": "https://info.toto.bg/results/5x35"
 }

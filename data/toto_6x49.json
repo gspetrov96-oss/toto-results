@@ -1,17 +1,17 @@
 {
   "game": "6x49",
-  "title": "Тираж 94 - 29.11.2026",
+  "title": "Тираж 95 - 03.12.2026",
   "drawings": [
     {
       "numbers": [
-        "3",
-        "9",
-        "20",
-        "27",
-        "28",
-        "34"
+        "14",
+        "15",
+        "26",
+        "38",
+        "43",
+        "45"
       ],
-      "jackpot": "2 032 490.26 euro",
+      "jackpot": "2 110 683.93 euro",
       "winnings": [
         {
           "label": "6 числа",
@@ -21,28 +21,28 @@
         },
         {
           "label": "5 числа",
-          "count": "13",
-          "amount": "1 888.10 euro",
-          "total": "24 545.30 euro"
+          "count": "7",
+          "amount": "3 215.80 euro",
+          "total": "22 510.60 euro"
         },
         {
           "label": "4 числа",
-          "count": "696",
-          "amount": "39.00 euro",
-          "total": "27 144.00 euro"
+          "count": "314",
+          "amount": "79.20 euro",
+          "total": "24 868.80 euro"
         },
         {
           "label": "3 числа",
-          "count": "13300",
-          "amount": "4.40 euro",
-          "total": "58 520.00 euro"
+          "count": "6870",
+          "amount": "7.80 euro",
+          "total": "53 586.00 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1796091182,
-  "draw": 94,
-  "draw_date": "2026-11-29",
+  "fetched": 1796377664,
+  "draw": 95,
+  "draw_date": "2026-12-03",
   "source_url": "https://info.toto.bg/results/6x49"
 }
