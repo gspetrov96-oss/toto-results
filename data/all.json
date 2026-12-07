@@ -1,68 +1,20 @@
 {
- "updated": "2026-12-04T20:54:00.311460+00:00",
+ "updated": "2026-12-07T00:33:05.314800+00:00",
  "games": {
   "6x49": {
    "game": "6x49",
-   "title": "Тираж 95 - 03.12.2026",
-   "drawings": [
-    {
-     "numbers": [
-      "14",
-      "15",
-      "26",
-      "38",
-      "43",
-      "45"
-     ],
-     "jackpot": "2 110 683.93 euro",
-     "winnings": [
-      {
-       "label": "6 числа",
-       "count": "0",
-       "amount": "0.00 euro",
-       "total": "0.00 euro"
-      },
-      {
-       "label": "5 числа",
-       "count": "7",
-       "amount": "3 215.80 euro",
-       "total": "22 510.60 euro"
-      },
-      {
-       "label": "4 числа",
-       "count": "314",
-       "amount": "79.20 euro",
-       "total": "24 868.80 euro"
-      },
-      {
-       "label": "3 числа",
-       "count": "6870",
-       "amount": "7.80 euro",
-       "total": "53 586.00 euro"
-      }
-     ],
-     "type": "standard"
-    }
-   ],
-   "fetched": 1796417612,
-   "draw": 95,
-   "draw_date": "2026-12-03",
-   "source_url": "https://info.toto.bg/results/6x49"
-  },
-  "6x42": {
-   "game": "6x42",
-   "title": "Тираж 95 - 03.12.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "numbers": [
       "8",
-      "17",
-      "20",
-      "22",
-      "24",
+      "16",
+      "21",
+      "31",
+      "32",
       "41"
      ],
-     "jackpot": "497 247.31 euro",
+     "jackpot": "2 216 099.27 euro",
      "winnings": [
       {
        "label": "6 числа",
@@ -72,171 +24,219 @@
       },
       {
        "label": "5 числа",
-       "count": "1",
-       "amount": "14 489.50 euro",
-       "total": "14 489.50 euro"
+       "count": "13",
+       "amount": "2 334.40 euro",
+       "total": "30 347.20 euro"
       },
       {
        "label": "4 числа",
-       "count": "269",
-       "amount": "53.90 euro",
-       "total": "14 499.10 euro"
+       "count": "739",
+       "amount": "45.40 euro",
+       "total": "33 550.60 euro"
       },
       {
        "label": "3 числа",
-       "count": "5428",
-       "amount": "3.80 euro",
-       "total": "20 626.40 euro"
+       "count": "11890",
+       "amount": "6.00 euro",
+       "total": "71 340.00 euro"
       }
      ],
      "type": "standard"
     }
    ],
-   "fetched": 1796417615,
-   "draw": 95,
-   "draw_date": "2026-12-03",
+   "fetched": 1796603557,
+   "draw": 96,
+   "draw_date": "2026-12-06",
+   "source_url": "https://info.toto.bg/results/6x49"
+  },
+  "6x42": {
+   "game": "6x42",
+   "title": "Тираж 96 - 06.12.2026",
+   "drawings": [
+    {
+     "numbers": [
+      "7",
+      "20",
+      "24",
+      "35",
+      "36",
+      "40"
+     ],
+     "jackpot": "523 726.62 euro",
+     "winnings": [
+      {
+       "label": "6 числа",
+       "count": "0",
+       "amount": "0.00 euro",
+       "total": "0.00 euro"
+      },
+      {
+       "label": "5 числа",
+       "count": "10",
+       "amount": "1 655.00 euro",
+       "total": "16 550.00 euro"
+      },
+      {
+       "label": "4 числа",
+       "count": "373",
+       "amount": "44.40 euro",
+       "total": "16 561.20 euro"
+      },
+      {
+       "label": "3 числа",
+       "count": "5563",
+       "amount": "4.30 euro",
+       "total": "23 920.90 euro"
+      }
+     ],
+     "type": "standard"
+    }
+   ],
+   "fetched": 1796603560,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/6x42"
   },
   "5x35": {
    "game": "5x35",
-   "title": "Тираж 95 - 03.12.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "numbers": [
-      "11",
-      "12",
+      "7",
+      "8",
       "13",
-      "16",
-      "28"
+      "19",
+      "34"
      ],
      "jackpot": "Няма",
      "winnings": [
       {
        "label": "5 числа",
-       "count": "0",
-       "amount": "0.00 euro",
-       "total": "0.00 euro"
+       "count": "2",
+       "amount": "13 104.40 euro",
+       "total": "26 208.80 euro"
       },
       {
        "label": "4 числа",
-       "count": "230",
-       "amount": "180.10 euro",
-       "total": "41 423.00 euro"
+       "count": "277",
+       "amount": "123.40 euro",
+       "total": "34 181.80 euro"
       },
       {
        "label": "3 числа",
-       "count": "8138",
-       "amount": "7.20 euro",
-       "total": "58 593.60 euro"
+       "count": "10625",
+       "amount": "5.00 euro",
+       "total": "53 125.00 euro"
       }
      ],
      "type": "standard"
     },
     {
      "numbers": [
-      "3",
-      "4",
-      "27",
-      "28",
-      "35"
+      "2",
+      "18",
+      "23",
+      "31",
+      "33"
      ],
      "jackpot": "Няма",
      "winnings": [
       {
        "label": "5 числа",
-       "count": "1",
-       "amount": "22 959.30 euro",
-       "total": "22 959.30 euro"
+       "count": "5",
+       "amount": "5 241.80 euro",
+       "total": "26 209.00 euro"
       },
       {
        "label": "4 числа",
-       "count": "177",
-       "amount": "169.20 euro",
-       "total": "29 948.40 euro"
+       "count": "475",
+       "amount": "72.00 euro",
+       "total": "34 200.00 euro"
       },
       {
        "label": "3 числа",
-       "count": "7253",
-       "amount": "6.50 euro",
-       "total": "47 144.50 euro"
+       "count": "11562",
+       "amount": "4.60 euro",
+       "total": "53 185.20 euro"
       }
      ],
      "type": "standard"
     }
    ],
-   "fetched": 1796417617,
-   "draw": 95,
-   "draw_date": "2026-12-03",
+   "fetched": 1796603562,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/5x35"
   },
   "joker": {
    "game": "joker",
-   "title": "Тираж 95 - 03.12.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "numbers": [
       "4",
-      "6",
-      "6"
+      "5",
+      "9"
      ],
      "positions": [
       "1",
       "2",
-      "9"
+      "6"
      ],
-     "jackpot": "34 115.80 euro",
+     "jackpot": "Спечелен",
      "winnings": [
       {
        "label": "3 числа",
-       "count": "0",
-       "amount": "0.00 euro",
-       "total": "0.00 euro"
+       "count": "9",
+       "amount": "8 657.70 euro",
+       "total": "77 919.30 euro"
       },
       {
        "label": "2 числа",
-       "count": "641",
-       "amount": "53.20 euro",
-       "total": "34 101.20 euro"
+       "count": "1799",
+       "amount": "24.40 euro",
+       "total": "43 895.60 euro"
       }
      ],
      "type": "joker"
     }
    ],
-   "fetched": 1796417619,
-   "draw": 95,
-   "draw_date": "2026-12-03",
+   "fetched": 1796603564,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/joker"
   },
   "rojdenden": {
    "game": "rojdenden",
-   "title": "Тираж 95 - 03.12.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "numbers": [
-      "35",
-      "6",
-      "16",
-      "5"
+      "0",
+      "5",
+      "2",
+      "7"
      ],
      "ymdd": [
       {
        "label": "Година",
-       "value": "35"
+       "value": "0"
       },
       {
        "label": "Месец",
-       "value": "6"
+       "value": "5"
       },
       {
        "label": "Дата",
-       "value": "16"
+       "value": "2"
       },
       {
        "label": "Ден",
-       "value": "5"
+       "value": "7"
       }
      ],
-     "jackpot": "14 173.31 euro",
+     "jackpot": "15 838.61 euro",
      "winnings": [
       {
        "label": "година + месец + дата + ден",
@@ -258,98 +258,98 @@
       },
       {
        "label": "година + месец + ден",
-       "count": "3",
-       "amount": "62.80 euro",
-       "total": "188.40 euro"
+       "count": "0",
+       "amount": "0.00 euro",
+       "total": "0.00 euro"
       },
       {
        "label": "година + дата",
-       "count": "1",
-       "amount": "188.50 euro",
-       "total": "188.50 euro"
+       "count": "9",
+       "amount": "23.10 euro",
+       "total": "207.90 euro"
       },
       {
        "label": "месец + дата + ден",
-       "count": "12",
-       "amount": "12.60 euro",
-       "total": "151.20 euro"
+       "count": "6",
+       "amount": "27.80 euro",
+       "total": "166.80 euro"
       },
       {
        "label": "година + месец",
-       "count": "11",
-       "amount": "17.10 euro",
-       "total": "188.10 euro"
+       "count": "24",
+       "amount": "8.70 euro",
+       "total": "208.80 euro"
       },
       {
        "label": "година + ден",
-       "count": "22",
-       "amount": "6.90 euro",
-       "total": "151.80 euro"
+       "count": "30",
+       "amount": "5.60 euro",
+       "total": "168.00 euro"
       },
       {
        "label": "месец + дата",
-       "count": "80",
-       "amount": "2.80 euro",
-       "total": "224.00 euro"
+       "count": "76",
+       "amount": "3.30 euro",
+       "total": "250.80 euro"
       },
       {
        "label": "дата + ден",
-       "count": "134",
-       "amount": "2.00 euro",
-       "total": "268.00 euro"
+       "count": "100",
+       "amount": "2.90 euro",
+       "total": "290.00 euro"
       },
       {
        "label": "година",
-       "count": "143",
-       "amount": "2.10 euro",
-       "total": "300.30 euro"
+       "count": "203",
+       "amount": "1.60 euro",
+       "total": "324.80 euro"
       },
       {
        "label": "месец + ден",
-       "count": "304",
+       "count": "357",
        "amount": "1.20 euro",
-       "total": "364.80 euro"
+       "total": "428.40 euro"
       },
       {
        "label": "дата",
-       "count": "791",
-       "amount": "1.00 euro",
-       "total": "791.00 euro"
+       "count": "772",
+       "amount": "1.10 euro",
+       "total": "849.20 euro"
       },
       {
        "label": "месец",
-       "count": "2060",
-       "amount": "0.62 euro",
-       "total": "1 277.20 euro"
+       "count": "2637",
+       "amount": "0.54 euro",
+       "total": "1 423.98 euro"
       },
       {
        "label": "ден",
-       "count": "3838",
-       "amount": "0.55 euro",
-       "total": "2 110.90 euro"
+       "count": "3846",
+       "amount": "0.61 euro",
+       "total": "2 346.06 euro"
       }
      ],
      "type": "rojdenden"
     }
    ],
-   "fetched": 1796417622,
-   "draw": 95,
-   "draw_date": "2026-12-03",
+   "fetched": 1796603567,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/rojdenden"
   },
   "zodiak": {
    "game": "zodiak",
-   "title": "Тираж 95 - 03.12.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "numbers": [
-      "8",
-      "23",
+      "4",
+      "15",
+      "17",
       "24",
-      "27",
-      "28"
+      "41"
      ],
-     "zodia": "10",
+     "zodia": "1",
      "jackpot": "1 500 000.00 euro",
      "winnings": [
       {
@@ -366,59 +366,59 @@
       },
       {
        "label": "4 числа + 1 зодия",
-       "count": "0",
-       "amount": "0.00 euro",
-       "total": "0.00 euro"
+       "count": "1",
+       "amount": "3 000.00 euro",
+       "total": "3 000.00 euro"
       },
       {
        "label": "4 числа",
-       "count": "3",
+       "count": "6",
        "amount": "300.00 euro",
-       "total": "900.00 euro"
+       "total": "1 800.00 euro"
       },
       {
        "label": "3 числа + 1 зодия",
-       "count": "37",
+       "count": "34",
        "amount": "60.00 euro",
-       "total": "2 220.00 euro"
+       "total": "2 040.00 euro"
       },
       {
        "label": "3 числа",
-       "count": "497",
+       "count": "389",
        "amount": "6.00 euro",
-       "total": "2 982.00 euro"
+       "total": "2 334.00 euro"
       },
       {
        "label": "2 числа + зодия",
-       "count": "564",
+       "count": "481",
        "amount": "3.00 euro",
-       "total": "1 692.00 euro"
+       "total": "1 443.00 euro"
       },
       {
        "label": "1 число + зодия",
-       "count": "2543",
+       "count": "2323",
        "amount": "1.00 euro",
-       "total": "2 543.00 euro"
+       "total": "2 323.00 euro"
       },
       {
        "label": "2 числа",
-       "count": "6293",
+       "count": "5445",
        "amount": "0.50 euro",
-       "total": "3 146.50 euro"
+       "total": "2 722.50 euro"
       },
       {
        "label": "1 зодия",
-       "count": "3281",
+       "count": "3378",
        "amount": "0.60 euro",
-       "total": "1 968.60 euro"
+       "total": "2 026.80 euro"
       }
      ],
      "type": "zodiak"
     }
    ],
-   "fetched": 1796417624,
-   "draw": 95,
-   "draw_date": "2026-12-03",
+   "fetched": 1796603569,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/zodiak"
   },
   "13t1": {
@@ -510,7 +510,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1796417626,
+   "fetched": 1796603572,
    "draw": 94,
    "draw_date": "2026-11-29",
    "source_url": "https://info.toto.bg/results/13t1"
@@ -588,7 +588,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1796417631,
+   "fetched": 1796603576,
    "draw": 94,
    "draw_date": "2026-11-29",
    "source_url": "https://info.toto.bg/results/12t1"
@@ -652,7 +652,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1796417636,
+   "fetched": 1796603581,
    "draw": 94,
    "draw_date": "2026-11-29",
    "source_url": "https://info.toto.bg/results/10t1"
