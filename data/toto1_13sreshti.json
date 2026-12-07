@@ -1,16 +1,16 @@
 {
   "game": "13t1",
-  "title": "Тираж 94 - 29.11.2026",
+  "title": "Тираж 96 - 06.12.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "1"
+          "result": "2"
         },
         {
           "match": "2",
-          "result": "1"
+          "result": "2"
         },
         {
           "match": "3",
@@ -18,7 +18,7 @@
         },
         {
           "match": "4",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "5",
@@ -30,7 +30,7 @@
         },
         {
           "match": "7",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "8",
@@ -42,7 +42,7 @@
         },
         {
           "match": "10",
-          "result": "1"
+          "result": "2"
         },
         {
           "match": "11",
@@ -50,14 +50,14 @@
         },
         {
           "match": "12",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "13",
           "result": "2"
         }
       ],
-      "jackpot": "10 304.50 euro",
+      "jackpot": "16 021.44 euro",
       "winnings": [
         {
           "label": "13 срещи",
@@ -67,28 +67,28 @@
         },
         {
           "label": "12 срещи",
-          "count": "2",
-          "amount": "1 026.00 euro",
-          "total": "2 052.00 euro"
+          "count": "0",
+          "amount": "0.00 euro",
+          "total": "0.00 euro"
         },
         {
           "label": "11 срещи",
-          "count": "31",
-          "amount": "82.70 euro",
-          "total": "2 563.70 euro"
+          "count": "10",
+          "amount": "357.30 euro",
+          "total": "3 573.00 euro"
         },
         {
           "label": "10 срещи",
-          "count": "223",
-          "amount": "16.10 euro",
-          "total": "3 590.30 euro"
+          "count": "103",
+          "amount": "48.60 euro",
+          "total": "5 005.80 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1796608854,
-  "draw": 94,
-  "draw_date": "2026-11-29",
+  "fetched": 1796662792,
+  "draw": 96,
+  "draw_date": "2026-12-06",
   "source_url": "https://info.toto.bg/results/13t1"
 }

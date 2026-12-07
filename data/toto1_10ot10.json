@@ -1,6 +1,6 @@
 {
   "game": "10t1",
-  "title": "Тираж 94 - 29.11.2026",
+  "title": "Тираж 96 - 06.12.2026",
   "drawings": [
     {
       "matches": [
@@ -10,7 +10,7 @@
         },
         {
           "match": "2",
-          "result": "1"
+          "result": "2"
         },
         {
           "match": "3",
@@ -18,23 +18,23 @@
         },
         {
           "match": "4",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "5",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "6",
-          "result": "2"
-        },
-        {
-          "match": "7",
           "result": "x"
         },
         {
-          "match": "8",
+          "match": "7",
           "result": "1"
+        },
+        {
+          "match": "8",
+          "result": "2"
         },
         {
           "match": "9",
@@ -42,10 +42,10 @@
         },
         {
           "match": "10",
-          "result": "1"
+          "result": "x"
         }
       ],
-      "jackpot": "374.75 euro",
+      "jackpot": "938.75 euro",
       "winnings": [
         {
           "label": "10 срещи",
@@ -57,8 +57,8 @@
       "type": "toto1"
     }
   ],
-  "fetched": 1796608863,
-  "draw": 94,
-  "draw_date": "2026-11-29",
+  "fetched": 1796662797,
+  "draw": 96,
+  "draw_date": "2026-12-06",
   "source_url": "https://info.toto.bg/results/10t1"
 }

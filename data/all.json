@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:01:08.191659+00:00",
+ "updated": "2026-12-07T16:59:59.181118+00:00",
  "games": {
   "6x49": {
    "game": "6x49",
@@ -44,7 +44,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1796608840,
+   "fetched": 1796662778,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/6x49"
@@ -92,7 +92,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1796608842,
+   "fetched": 1796662781,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/6x42"
@@ -164,7 +164,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1796608845,
+   "fetched": 1796662783,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/5x35"
@@ -202,7 +202,7 @@
      "type": "joker"
     }
    ],
-   "fetched": 1796608847,
+   "fetched": 1796662785,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/joker"
@@ -332,7 +332,7 @@
      "type": "rojdenden"
     }
    ],
-   "fetched": 1796608849,
+   "fetched": 1796662787,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/rojdenden"
@@ -416,24 +416,24 @@
      "type": "zodiak"
     }
    ],
-   "fetched": 1796608852,
+   "fetched": 1796662790,
    "draw": 96,
    "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/zodiak"
   },
   "13t1": {
    "game": "13t1",
-   "title": "Тираж 94 - 29.11.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "matches": [
       {
        "match": "1",
-       "result": "1"
+       "result": "2"
       },
       {
        "match": "2",
-       "result": "1"
+       "result": "2"
       },
       {
        "match": "3",
@@ -441,7 +441,7 @@
       },
       {
        "match": "4",
-       "result": "2"
+       "result": "1"
       },
       {
        "match": "5",
@@ -453,7 +453,7 @@
       },
       {
        "match": "7",
-       "result": "2"
+       "result": "x"
       },
       {
        "match": "8",
@@ -465,7 +465,7 @@
       },
       {
        "match": "10",
-       "result": "1"
+       "result": "2"
       },
       {
        "match": "11",
@@ -473,14 +473,14 @@
       },
       {
        "match": "12",
-       "result": "x"
+       "result": "1"
       },
       {
        "match": "13",
        "result": "2"
       }
      ],
-     "jackpot": "10 304.50 euro",
+     "jackpot": "16 021.44 euro",
      "winnings": [
       {
        "label": "13 срещи",
@@ -490,52 +490,52 @@
       },
       {
        "label": "12 срещи",
-       "count": "2",
-       "amount": "1 026.00 euro",
-       "total": "2 052.00 euro"
+       "count": "0",
+       "amount": "0.00 euro",
+       "total": "0.00 euro"
       },
       {
        "label": "11 срещи",
-       "count": "31",
-       "amount": "82.70 euro",
-       "total": "2 563.70 euro"
+       "count": "10",
+       "amount": "357.30 euro",
+       "total": "3 573.00 euro"
       },
       {
        "label": "10 срещи",
-       "count": "223",
-       "amount": "16.10 euro",
-       "total": "3 590.30 euro"
+       "count": "103",
+       "amount": "48.60 euro",
+       "total": "5 005.80 euro"
       }
      ],
      "type": "toto1"
     }
    ],
-   "fetched": 1796608854,
-   "draw": 94,
-   "draw_date": "2026-11-29",
+   "fetched": 1796662792,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/13t1"
   },
   "12t1": {
    "game": "12t1",
-   "title": "Тираж 94 - 29.11.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "matches": [
       {
        "match": "1",
-       "result": "1"
+       "result": "x"
       },
       {
        "match": "2",
-       "result": "2"
+       "result": "x"
       },
       {
        "match": "3",
-       "result": "1"
+       "result": "x"
       },
       {
        "match": "4",
-       "result": "x"
+       "result": "1"
       },
       {
        "match": "5",
@@ -543,15 +543,15 @@
       },
       {
        "match": "6",
-       "result": "2"
-      },
-      {
-       "match": "7",
        "result": "1"
       },
       {
+       "match": "7",
+       "result": "2"
+      },
+      {
        "match": "8",
-       "result": "x"
+       "result": "1"
       },
       {
        "match": "9",
@@ -559,43 +559,43 @@
       },
       {
        "match": "10",
-       "result": "x"
+       "result": "2"
       },
       {
        "match": "11",
-       "result": "2"
+       "result": "x"
       },
       {
        "match": "12",
-       "result": "2"
+       "result": "1"
       }
      ],
-     "jackpot": "1 597.83 euro",
+     "jackpot": "Спечелен",
      "winnings": [
       {
        "label": "12 срещи",
-       "count": "0",
-       "amount": "0.00 euro",
-       "total": "0.00 euro"
+       "count": "1",
+       "amount": "2 034.10 euro",
+       "total": "2 034.10 euro"
       },
       {
        "label": "11 срещи",
        "count": "2",
-       "amount": "183.70 euro",
-       "total": "367.40 euro"
+       "amount": "218.10 euro",
+       "total": "436.20 euro"
       }
      ],
      "type": "toto1"
     }
    ],
-   "fetched": 1796608859,
-   "draw": 94,
-   "draw_date": "2026-11-29",
+   "fetched": 1796662794,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/12t1"
   },
   "10t1": {
    "game": "10t1",
-   "title": "Тираж 94 - 29.11.2026",
+   "title": "Тираж 96 - 06.12.2026",
    "drawings": [
     {
      "matches": [
@@ -605,7 +605,7 @@
       },
       {
        "match": "2",
-       "result": "1"
+       "result": "2"
       },
       {
        "match": "3",
@@ -613,23 +613,23 @@
       },
       {
        "match": "4",
-       "result": "x"
+       "result": "1"
       },
       {
        "match": "5",
-       "result": "x"
+       "result": "1"
       },
       {
        "match": "6",
-       "result": "2"
-      },
-      {
-       "match": "7",
        "result": "x"
       },
       {
-       "match": "8",
+       "match": "7",
        "result": "1"
+      },
+      {
+       "match": "8",
+       "result": "2"
       },
       {
        "match": "9",
@@ -637,10 +637,10 @@
       },
       {
        "match": "10",
-       "result": "1"
+       "result": "x"
       }
      ],
-     "jackpot": "374.75 euro",
+     "jackpot": "938.75 euro",
      "winnings": [
       {
        "label": "10 срещи",
@@ -652,9 +652,9 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1796608863,
-   "draw": 94,
-   "draw_date": "2026-11-29",
+   "fetched": 1796662797,
+   "draw": 96,
+   "draw_date": "2026-12-06",
    "source_url": "https://info.toto.bg/results/10t1"
   }
  }
