@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:59:59.182128+00:00",
+  "updated": "2026-12-08T02:04:48.456132+00:00",
   "games": {
     "6x49": true,
     "6x42": true,
@@ -21,8 +21,8 @@
     "message": "",
     "http_status": 200,
     "final_url": "https://info.toto.bg/",
-    "bytes": 88310,
-    "elapsed_s": 0.63,
+    "bytes": 88317,
+    "elapsed_s": 0.72,
     "content_type": "text/html; charset=UTF-8",
     "content_encoding": "gzip",
     "server": "",
@@ -30,15 +30,15 @@
     "user_agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36"
   },
   "last_success": {
-    "6x49": "2026-12-07T16:59:38.782262+00:00",
-    "6x42": "2026-12-07T16:59:41.084444+00:00",
-    "5x35": "2026-12-07T16:59:43.380447+00:00",
-    "joker": "2026-12-07T16:59:45.671441+00:00",
-    "rojdenden": "2026-12-07T16:59:47.987184+00:00",
-    "zodiak": "2026-12-07T16:59:50.281637+00:00",
-    "13t1": "2026-12-07T16:59:52.591315+00:00",
-    "12t1": "2026-12-07T16:59:54.887951+00:00",
-    "10t1": "2026-12-07T16:59:57.180972+00:00"
+    "6x49": "2026-12-08T02:04:27.939120+00:00",
+    "6x42": "2026-12-08T02:04:30.243424+00:00",
+    "5x35": "2026-12-08T02:04:32.561338+00:00",
+    "joker": "2026-12-08T02:04:34.864838+00:00",
+    "rojdenden": "2026-12-08T02:04:37.198329+00:00",
+    "zodiak": "2026-12-08T02:04:39.502254+00:00",
+    "13t1": "2026-12-08T02:04:41.818343+00:00",
+    "12t1": "2026-12-08T02:04:44.136223+00:00",
+    "10t1": "2026-12-08T02:04:46.454281+00:00"
   },
   "details": {
     "6x49": {
@@ -64,7 +64,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/6x49",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
@@ -80,7 +80,7 @@
         "http_status": 200,
         "final_url": "https://info.toto.bg/results/6x42",
         "bytes": 85103,
-        "elapsed_s": 0.28,
+        "elapsed_s": 0.27,
         "content_type": "text/html; charset=UTF-8",
         "content_encoding": "gzip",
         "server": "",
@@ -91,7 +91,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/6x42",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
@@ -118,7 +118,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/5x35",
       "drawings": 2,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
@@ -145,7 +145,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/joker",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
@@ -172,7 +172,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/rojdenden",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
@@ -188,7 +188,7 @@
         "http_status": 200,
         "final_url": "https://info.toto.bg/results/zodiak",
         "bytes": 87719,
-        "elapsed_s": 0.28,
+        "elapsed_s": 0.27,
         "content_type": "text/html; charset=UTF-8",
         "content_encoding": "gzip",
         "server": "",
@@ -199,14 +199,14 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/zodiak",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
     "13t1": {
       "file": "toto1_13sreshti.json",
-      "saved_draw": 94,
-      "saved_draw_date": "2026-11-29",
+      "saved_draw": 96,
+      "saved_draw_date": "2026-12-06",
       "fetch": {
         "url": "https://info.toto.bg/results/13t1",
         "ok": true,
@@ -215,7 +215,7 @@
         "http_status": 200,
         "final_url": "https://info.toto.bg/results/13t1",
         "bytes": 87119,
-        "elapsed_s": 0.29,
+        "elapsed_s": 0.28,
         "content_type": "text/html; charset=UTF-8",
         "content_encoding": "gzip",
         "server": "",
@@ -226,14 +226,14 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/13t1",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
     "12t1": {
       "file": "toto1_12tip.json",
-      "saved_draw": 94,
-      "saved_draw_date": "2026-11-29",
+      "saved_draw": 96,
+      "saved_draw_date": "2026-12-06",
       "fetch": {
         "url": "https://info.toto.bg/results/12t1",
         "ok": true,
@@ -242,7 +242,7 @@
         "http_status": 200,
         "final_url": "https://info.toto.bg/results/12t1",
         "bytes": 85570,
-        "elapsed_s": 0.28,
+        "elapsed_s": 0.29,
         "content_type": "text/html; charset=UTF-8",
         "content_encoding": "gzip",
         "server": "",
@@ -253,14 +253,14 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/12t1",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     },
     "10t1": {
       "file": "toto1_10ot10.json",
-      "saved_draw": 94,
-      "saved_draw_date": "2026-11-29",
+      "saved_draw": 96,
+      "saved_draw_date": "2026-12-06",
       "fetch": {
         "url": "https://info.toto.bg/results/10t1",
         "ok": true,
@@ -269,7 +269,7 @@
         "http_status": 200,
         "final_url": "https://info.toto.bg/results/10t1",
         "bytes": 84747,
-        "elapsed_s": 0.27,
+        "elapsed_s": 0.29,
         "content_type": "text/html; charset=UTF-8",
         "content_encoding": "gzip",
         "server": "",
@@ -280,7 +280,7 @@
       "draw_date": "2026-12-06",
       "source_url": "https://info.toto.bg/results/10t1",
       "drawings": 1,
-      "draw_age_days": 1,
+      "draw_age_days": 2,
       "status": "ok",
       "reason": ""
     }
