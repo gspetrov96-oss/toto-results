@@ -1,20 +1,20 @@
 {
   "game": "13t1",
-  "title": "Тираж 96 - 06.12.2026",
+  "title": "Тираж 97 - 10.12.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "2",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "3",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "4",
@@ -26,23 +26,23 @@
         },
         {
           "match": "6",
-          "result": "x"
+          "result": "2"
         },
         {
           "match": "7",
-          "result": "x"
+          "result": "1"
         },
         {
           "match": "8",
-          "result": "2"
-        },
-        {
-          "match": "9",
           "result": "x"
         },
         {
-          "match": "10",
+          "match": "9",
           "result": "2"
+        },
+        {
+          "match": "10",
+          "result": "1"
         },
         {
           "match": "11",
@@ -50,14 +50,14 @@
         },
         {
           "match": "12",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "13",
           "result": "2"
         }
       ],
-      "jackpot": "16 021.44 euro",
+      "jackpot": "18 427.87 euro",
       "winnings": [
         {
           "label": "13 срещи",
@@ -67,28 +67,28 @@
         },
         {
           "label": "12 срещи",
-          "count": "0",
-          "amount": "0.00 euro",
-          "total": "0.00 euro"
+          "count": "4",
+          "amount": "601.60 euro",
+          "total": "2 406.40 euro"
         },
         {
           "label": "11 срещи",
-          "count": "10",
-          "amount": "357.30 euro",
-          "total": "3 573.00 euro"
+          "count": "102",
+          "amount": "29.50 euro",
+          "total": "3 009.00 euro"
         },
         {
           "label": "10 срещи",
-          "count": "103",
-          "amount": "48.60 euro",
-          "total": "5 005.80 euro"
+          "count": "939",
+          "amount": "4.50 euro",
+          "total": "4 225.50 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1796695481,
-  "draw": 96,
-  "draw_date": "2026-12-06",
+  "fetched": 1796980967,
+  "draw": 97,
+  "draw_date": "2026-12-10",
   "source_url": "https://info.toto.bg/results/13t1"
 }

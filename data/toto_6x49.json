@@ -1,17 +1,17 @@
 {
   "game": "6x49",
-  "title": "Тираж 96 - 06.12.2026",
+  "title": "Тираж 97 - 10.12.2026",
   "drawings": [
     {
       "numbers": [
         "8",
-        "16",
-        "21",
-        "31",
-        "32",
-        "41"
+        "11",
+        "18",
+        "36",
+        "39",
+        "43"
       ],
-      "jackpot": "2 216 099.27 euro",
+      "jackpot": "2 303 505.43 euro",
       "winnings": [
         {
           "label": "6 числа",
@@ -22,27 +22,27 @@
         {
           "label": "5 числа",
           "count": "13",
-          "amount": "2 334.40 euro",
-          "total": "30 347.20 euro"
+          "amount": "1 935.60 euro",
+          "total": "25 162.80 euro"
         },
         {
           "label": "4 числа",
-          "count": "739",
-          "amount": "45.40 euro",
-          "total": "33 550.60 euro"
+          "count": "450",
+          "amount": "61.80 euro",
+          "total": "27 810.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "11890",
-          "amount": "6.00 euro",
-          "total": "71 340.00 euro"
+          "count": "9311",
+          "amount": "6.40 euro",
+          "total": "59 590.40 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1796695467,
-  "draw": 96,
-  "draw_date": "2026-12-06",
+  "fetched": 1796980953,
+  "draw": 97,
+  "draw_date": "2026-12-10",
   "source_url": "https://info.toto.bg/results/6x49"
 }

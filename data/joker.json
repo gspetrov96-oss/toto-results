@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 96 - 06.12.2026",
+  "title": "Тираж 97 - 10.12.2026",
   "drawings": [
     {
       "numbers": [
-        "4",
-        "5",
-        "9"
+        "9",
+        "8",
+        "5"
       ],
       "positions": [
-        "1",
-        "2",
-        "6"
+        "3",
+        "6",
+        "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "9",
-          "amount": "8 657.70 euro",
-          "total": "77 919.30 euro"
+          "count": "25",
+          "amount": "1 557.70 euro",
+          "total": "38 942.50 euro"
         },
         {
           "label": "2 числа",
-          "count": "1799",
-          "amount": "24.40 euro",
-          "total": "43 895.60 euro"
+          "count": "2969",
+          "amount": "13.10 euro",
+          "total": "38 893.90 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1796695474,
-  "draw": 96,
-  "draw_date": "2026-12-06",
+  "fetched": 1796980960,
+  "draw": 97,
+  "draw_date": "2026-12-10",
   "source_url": "https://info.toto.bg/results/joker"
 }
