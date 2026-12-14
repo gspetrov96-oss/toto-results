@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 97 - 10.12.2026",
+  "title": "Тираж 98 - 13.12.2026",
   "drawings": [
     {
       "numbers": [
         "9",
-        "8",
+        "5",
         "5"
       ],
       "positions": [
-        "3",
-        "6",
+        "1",
+        "2",
         "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "25",
-          "amount": "1 557.70 euro",
-          "total": "38 942.50 euro"
+          "count": "5",
+          "amount": "8 421.60 euro",
+          "total": "42 108.00 euro"
         },
         {
           "label": "2 числа",
-          "count": "2969",
-          "amount": "13.10 euro",
-          "total": "38 893.90 euro"
+          "count": "1592",
+          "amount": "26.50 euro",
+          "total": "42 188.00 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1797054891,
-  "draw": 97,
-  "draw_date": "2026-12-10",
+  "fetched": 1797235856,
+  "draw": 98,
+  "draw_date": "2026-12-13",
   "source_url": "https://info.toto.bg/results/joker"
 }
