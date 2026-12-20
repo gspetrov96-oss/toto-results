@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 99 - 17.12.2026",
+  "title": "Тираж 100 - 20.12.2026",
   "drawings": [
     {
       "numbers": [
-        "4",
-        "8",
+        "2",
+        "7",
         "3"
       ],
       "positions": [
-        "3",
         "5",
-        "7"
+        "6",
+        "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "38",
-          "amount": "1 022.60 euro",
-          "total": "38 858.80 euro"
+          "count": "6",
+          "amount": "7 132.40 euro",
+          "total": "42 794.40 euro"
         },
         {
           "label": "2 числа",
-          "count": "3852",
-          "amount": "10.10 euro",
-          "total": "38 905.20 euro"
+          "count": "1926",
+          "amount": "22.20 euro",
+          "total": "42 757.20 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1797615836,
-  "draw": 99,
-  "draw_date": "2026-12-17",
+  "fetched": 1797803559,
+  "draw": 100,
+  "draw_date": "2026-12-20",
   "source_url": "https://info.toto.bg/results/joker"
 }

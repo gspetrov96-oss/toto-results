@@ -1,17 +1,17 @@
 {
   "game": "6x42",
-  "title": "Тираж 99 - 17.12.2026",
+  "title": "Тираж 100 - 20.12.2026",
   "drawings": [
     {
       "numbers": [
-        "3",
-        "10",
-        "12",
-        "27",
-        "32",
-        "34"
+        "6",
+        "14",
+        "20",
+        "21",
+        "22",
+        "41"
       ],
-      "jackpot": "602 901.01 euro",
+      "jackpot": "632 104.82 euro",
       "winnings": [
         {
           "label": "6 числа",
@@ -21,28 +21,28 @@
         },
         {
           "label": "5 числа",
-          "count": "14",
-          "amount": "1 158.00 euro",
-          "total": "16 212.00 euro"
+          "count": "9",
+          "amount": "2 028.10 euro",
+          "total": "18 252.90 euro"
         },
         {
           "label": "4 числа",
-          "count": "421",
-          "amount": "38.50 euro",
-          "total": "16 208.50 euro"
+          "count": "371",
+          "amount": "49.20 euro",
+          "total": "18 253.20 euro"
         },
         {
           "label": "3 числа",
-          "count": "6247",
-          "amount": "3.70 euro",
-          "total": "23 113.90 euro"
+          "count": "6281",
+          "amount": "4.20 euro",
+          "total": "26 380.20 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1797615831,
-  "draw": 99,
-  "draw_date": "2026-12-17",
+  "fetched": 1797803554,
+  "draw": 100,
+  "draw_date": "2026-12-20",
   "source_url": "https://info.toto.bg/results/6x42"
 }
