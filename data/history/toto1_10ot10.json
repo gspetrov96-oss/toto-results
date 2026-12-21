@@ -2,6 +2,55 @@
  "game": "10t1",
  "draws": [
   {
+   "draw": 100,
+   "draw_date": "2026-12-20",
+   "title": "Тираж 100 - 20.12.2026",
+   "type": "toto1",
+   "matches": [
+    {
+     "match": "1",
+     "result": "2"
+    },
+    {
+     "match": "2",
+     "result": "x"
+    },
+    {
+     "match": "3",
+     "result": "2"
+    },
+    {
+     "match": "4",
+     "result": "2"
+    },
+    {
+     "match": "5",
+     "result": "x"
+    },
+    {
+     "match": "6",
+     "result": "1"
+    },
+    {
+     "match": "7",
+     "result": "x"
+    },
+    {
+     "match": "8",
+     "result": "x"
+    },
+    {
+     "match": "9",
+     "result": "1"
+    },
+    {
+     "match": "10",
+     "result": "1"
+    }
+   ],
+   "jackpot": "4 308.60 euro"
+  },
+  {
    "draw": 98,
    "draw_date": "2026-12-13",
    "title": "Тираж 98 - 13.12.2026",
@@ -345,6 +394,6 @@
    "jackpot": "Спечелен"
   }
  ],
- "updated": "2026-12-14T08:11:07.808581+00:00",
- "count": 7
+ "updated": "2026-12-21T12:58:47.671055+00:00",
+ "count": 8
 }

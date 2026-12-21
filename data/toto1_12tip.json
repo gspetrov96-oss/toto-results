@@ -1,12 +1,12 @@
 {
   "game": "12t1",
-  "title": "Тираж 98 - 13.12.2026",
+  "title": "Тираж 100 - 20.12.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "1"
+          "result": "2"
         },
         {
           "match": "2",
@@ -14,19 +14,19 @@
         },
         {
           "match": "3",
-          "result": "x"
+          "result": "2"
         },
         {
           "match": "4",
-          "result": "2"
-        },
-        {
-          "match": "5",
           "result": "1"
         },
         {
+          "match": "5",
+          "result": "x"
+        },
+        {
           "match": "6",
-          "result": "2"
+          "result": "1"
         },
         {
           "match": "7",
@@ -34,26 +34,26 @@
         },
         {
           "match": "8",
-          "result": "1"
-        },
-        {
-          "match": "9",
           "result": "2"
         },
         {
-          "match": "10",
+          "match": "9",
           "result": "1"
         },
         {
+          "match": "10",
+          "result": "2"
+        },
+        {
           "match": "11",
-          "result": "1"
+          "result": "x"
         },
         {
           "match": "12",
           "result": "2"
         }
       ],
-      "jackpot": "603.85 euro",
+      "jackpot": "1 109.25 euro",
       "winnings": [
         {
           "label": "12 срещи",
@@ -63,16 +63,16 @@
         },
         {
           "label": "11 срещи",
-          "count": "0",
-          "amount": "0.00 euro",
-          "total": "0.00 euro"
+          "count": "3",
+          "amount": "168.50 euro",
+          "total": "505.50 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1797810443,
-  "draw": 98,
-  "draw_date": "2026-12-13",
+  "fetched": 1797857925,
+  "draw": 100,
+  "draw_date": "2026-12-20",
   "source_url": "https://info.toto.bg/results/12t1"
 }

@@ -2,6 +2,67 @@
  "game": "13t1",
  "draws": [
   {
+   "draw": 100,
+   "draw_date": "2026-12-20",
+   "title": "Тираж 100 - 20.12.2026",
+   "type": "toto1",
+   "matches": [
+    {
+     "match": "1",
+     "result": "1"
+    },
+    {
+     "match": "2",
+     "result": "2"
+    },
+    {
+     "match": "3",
+     "result": "1"
+    },
+    {
+     "match": "4",
+     "result": "1"
+    },
+    {
+     "match": "5",
+     "result": "x"
+    },
+    {
+     "match": "6",
+     "result": "1"
+    },
+    {
+     "match": "7",
+     "result": "x"
+    },
+    {
+     "match": "8",
+     "result": "2"
+    },
+    {
+     "match": "9",
+     "result": "2"
+    },
+    {
+     "match": "10",
+     "result": "1"
+    },
+    {
+     "match": "11",
+     "result": "2"
+    },
+    {
+     "match": "12",
+     "result": "2"
+    },
+    {
+     "match": "13",
+     "result": "x"
+    }
+   ],
+   "jackpot": "1 441.16 euro"
+  },
+  {
    "draw": 98,
    "draw_date": "2026-12-13",
    "title": "Тираж 98 - 13.12.2026",
@@ -612,6 +673,6 @@
    "jackpot": "7 160.07 euro"
   }
  ],
- "updated": "2026-12-14T08:11:03.178640+00:00",
- "count": 10
+ "updated": "2026-12-21T12:58:42.901211+00:00",
+ "count": 11
 }
