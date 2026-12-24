@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 100 - 20.12.2026",
+  "title": "Тираж 101 - 24.12.2026",
   "drawings": [
     {
       "numbers": [
-        "2",
-        "7",
-        "3"
+        "8",
+        "0",
+        "9"
       ],
       "positions": [
-        "5",
-        "6",
+        "3",
+        "4",
         "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "6",
-          "amount": "7 132.40 euro",
-          "total": "42 794.40 euro"
+          "count": "4",
+          "amount": "12 329.60 euro",
+          "total": "49 318.40 euro"
         },
         {
           "label": "2 числа",
-          "count": "1926",
-          "amount": "22.20 euro",
-          "total": "42 757.20 euro"
+          "count": "769",
+          "amount": "64.10 euro",
+          "total": "49 292.90 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1797887157,
-  "draw": 100,
-  "draw_date": "2026-12-20",
+  "fetched": 1798153890,
+  "draw": 101,
+  "draw_date": "2026-12-24",
   "source_url": "https://info.toto.bg/results/joker"
 }

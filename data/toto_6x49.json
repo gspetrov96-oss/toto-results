@@ -1,17 +1,17 @@
 {
   "game": "6x49",
-  "title": "Тираж 100 - 20.12.2026",
+  "title": "Тираж 101 - 24.12.2026",
   "drawings": [
     {
       "numbers": [
-        "8",
-        "11",
-        "13",
-        "21",
-        "35",
-        "38"
+        "3",
+        "9",
+        "14",
+        "30",
+        "44",
+        "46"
       ],
-      "jackpot": "1 596 001.63 euro",
+      "jackpot": "1 726 086.61 euro",
       "winnings": [
         {
           "label": "6 числа",
@@ -21,28 +21,28 @@
         },
         {
           "label": "5 числа",
-          "count": "8",
-          "amount": "3 454.60 euro",
-          "total": "27 636.80 euro"
+          "count": "9",
+          "amount": "4 161.00 euro",
+          "total": "37 449.00 euro"
         },
         {
           "label": "4 числа",
-          "count": "636",
-          "amount": "48.00 euro",
-          "total": "30 528.00 euro"
+          "count": "655",
+          "amount": "63.20 euro",
+          "total": "41 396.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "11945",
-          "amount": "5.50 euro",
-          "total": "65 697.50 euro"
+          "count": "13298",
+          "amount": "6.70 euro",
+          "total": "89 096.60 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1797887150,
-  "draw": 100,
-  "draw_date": "2026-12-20",
+  "fetched": 1798153883,
+  "draw": 101,
+  "draw_date": "2026-12-24",
   "source_url": "https://info.toto.bg/results/6x49"
 }

@@ -1,16 +1,16 @@
 {
   "game": "zodiak",
-  "title": "Тираж 100 - 20.12.2026",
+  "title": "Тираж 101 - 24.12.2026",
   "drawings": [
     {
       "numbers": [
-        "2",
-        "23",
-        "39",
-        "48",
-        "50"
+        "3",
+        "19",
+        "33",
+        "42",
+        "46"
       ],
-      "zodia": "7",
+      "zodia": "3",
       "jackpot": "1 500 000.00 euro",
       "winnings": [
         {
@@ -39,46 +39,46 @@
         },
         {
           "label": "3 числа + 1 зодия",
-          "count": "25",
+          "count": "54",
           "amount": "60.00 euro",
-          "total": "1 500.00 euro"
+          "total": "3 240.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "248",
+          "count": "331",
           "amount": "6.00 euro",
-          "total": "1 488.00 euro"
+          "total": "1 986.00 euro"
         },
         {
           "label": "2 числа + зодия",
-          "count": "406",
+          "count": "547",
           "amount": "3.00 euro",
-          "total": "1 218.00 euro"
+          "total": "1 641.00 euro"
         },
         {
           "label": "1 число + зодия",
-          "count": "2421",
+          "count": "2926",
           "amount": "1.00 euro",
-          "total": "2 421.00 euro"
+          "total": "2 926.00 euro"
         },
         {
           "label": "2 числа",
-          "count": "4196",
+          "count": "5543",
           "amount": "0.50 euro",
-          "total": "2 098.00 euro"
+          "total": "2 771.50 euro"
         },
         {
           "label": "1 зодия",
-          "count": "4828",
+          "count": "4602",
           "amount": "0.60 euro",
-          "total": "2 896.80 euro"
+          "total": "2 761.20 euro"
         }
       ],
       "type": "zodiak"
     }
   ],
-  "fetched": 1797887162,
-  "draw": 100,
-  "draw_date": "2026-12-20",
+  "fetched": 1798153895,
+  "draw": 101,
+  "draw_date": "2026-12-24",
   "source_url": "https://info.toto.bg/results/zodiak"
 }
