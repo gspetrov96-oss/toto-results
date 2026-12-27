@@ -1,18 +1,18 @@
 {
   "game": "rojdenden",
-  "title": "Тираж 101 - 24.12.2026",
+  "title": "Тираж 102 - 27.12.2026",
   "drawings": [
     {
       "numbers": [
-        "63",
-        "11",
         "19",
-        "1"
+        "11",
+        "27",
+        "2"
       ],
       "ymdd": [
         {
           "label": "Година",
-          "value": "63"
+          "value": "19"
         },
         {
           "label": "Месец",
@@ -20,14 +20,14 @@
         },
         {
           "label": "Дата",
-          "value": "19"
+          "value": "27"
         },
         {
           "label": "Ден",
-          "value": "1"
+          "value": "2"
         }
       ],
-      "jackpot": "21 139.17 euro",
+      "jackpot": "22 306.45 euro",
       "winnings": [
         {
           "label": "година + месец + дата + ден",
@@ -37,94 +37,94 @@
         },
         {
           "label": "година + месец + дата",
-          "count": "3",
-          "amount": "162.20 euro",
-          "total": "486.60 euro"
-        },
-        {
-          "label": "година + дата + ден",
           "count": "0",
           "amount": "0.00 euro",
           "total": "0.00 euro"
         },
         {
-          "label": "година + месец + ден",
+          "label": "година + дата + ден",
           "count": "2",
-          "amount": "121.70 euro",
-          "total": "243.40 euro"
+          "amount": "172.90 euro",
+          "total": "345.80 euro"
+        },
+        {
+          "label": "година + месец + ден",
+          "count": "5",
+          "amount": "43.20 euro",
+          "total": "216.00 euro"
         },
         {
           "label": "година + дата",
-          "count": "20",
-          "amount": "12.20 euro",
-          "total": "244.00 euro"
+          "count": "15",
+          "amount": "14.40 euro",
+          "total": "216.00 euro"
         },
         {
           "label": "месец + дата + ден",
           "count": "10",
-          "amount": "19.50 euro",
-          "total": "195.00 euro"
+          "amount": "17.30 euro",
+          "total": "173.00 euro"
         },
         {
           "label": "година + месец",
-          "count": "26",
-          "amount": "9.40 euro",
-          "total": "244.40 euro"
+          "count": "19",
+          "amount": "11.40 euro",
+          "total": "216.60 euro"
         },
         {
           "label": "година + ден",
-          "count": "60",
-          "amount": "3.20 euro",
-          "total": "192.00 euro"
+          "count": "63",
+          "amount": "2.70 euro",
+          "total": "170.10 euro"
         },
         {
           "label": "месец + дата",
-          "count": "102",
-          "amount": "2.90 euro",
-          "total": "295.80 euro"
+          "count": "72",
+          "amount": "3.60 euro",
+          "total": "259.20 euro"
         },
         {
           "label": "дата + ден",
-          "count": "195",
-          "amount": "1.80 euro",
-          "total": "351.00 euro"
+          "count": "156",
+          "amount": "1.90 euro",
+          "total": "296.40 euro"
         },
         {
           "label": "година",
-          "count": "406",
-          "amount": "0.96 euro",
-          "total": "389.76 euro"
+          "count": "273",
+          "amount": "1.30 euro",
+          "total": "354.90 euro"
         },
         {
           "label": "месец + ден",
-          "count": "393",
+          "count": "371",
           "amount": "1.20 euro",
-          "total": "471.60 euro"
+          "total": "445.20 euro"
         },
         {
           "label": "дата",
-          "count": "1122",
-          "amount": "0.91 euro",
-          "total": "1 021.02 euro"
+          "count": "866",
+          "amount": "1.10 euro",
+          "total": "952.60 euro"
         },
         {
           "label": "месец",
-          "count": "2516",
-          "amount": "0.66 euro",
-          "total": "1 660.56 euro"
+          "count": "2341",
+          "amount": "0.63 euro",
+          "total": "1 474.83 euro"
         },
         {
           "label": "ден",
-          "count": "4625",
-          "amount": "0.59 euro",
-          "total": "2 728.75 euro"
+          "count": "4057",
+          "amount": "0.60 euro",
+          "total": "2 434.20 euro"
         }
       ],
       "type": "rojdenden"
     }
   ],
-  "fetched": 1798224310,
-  "draw": 101,
-  "draw_date": "2026-12-24",
+  "fetched": 1798410932,
+  "draw": 102,
+  "draw_date": "2026-12-27",
   "source_url": "https://info.toto.bg/results/rojdenden"
 }
