@@ -1,12 +1,12 @@
 {
   "game": "10t1",
-  "title": "Тираж 100 - 20.12.2026",
+  "title": "Тираж 102 - 27.12.2026",
   "drawings": [
     {
       "matches": [
         {
           "match": "1",
-          "result": "2"
+          "result": "x"
         },
         {
           "match": "2",
@@ -22,7 +22,7 @@
         },
         {
           "match": "5",
-          "result": "x"
+          "result": "2"
         },
         {
           "match": "6",
@@ -42,23 +42,23 @@
         },
         {
           "match": "10",
-          "result": "1"
+          "result": "2"
         }
       ],
-      "jackpot": "4 308.60 euro",
+      "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "10 срещи",
-          "count": "0",
-          "amount": "0.00 euro",
-          "total": "0.00 euro"
+          "count": "1",
+          "amount": "9 938.70 euro",
+          "total": "9 938.70 euro"
         }
       ],
       "type": "toto1"
     }
   ],
-  "fetched": 1798416655,
-  "draw": 100,
-  "draw_date": "2026-12-20",
+  "fetched": 1798467431,
+  "draw": 102,
+  "draw_date": "2026-12-27",
   "source_url": "https://info.toto.bg/results/10t1"
 }
