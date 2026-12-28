@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:17:13.453904+00:00",
+ "updated": "2026-12-28T22:31:36.069282+00:00",
  "games": {
   "6x49": {
    "game": "6x49",
@@ -44,7 +44,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1798467412,
+   "fetched": 1798497074,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/6x49"
@@ -92,7 +92,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1798467415,
+   "fetched": 1798497077,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/6x42"
@@ -164,7 +164,7 @@
      "type": "standard"
     }
    ],
-   "fetched": 1798467417,
+   "fetched": 1798497079,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/5x35"
@@ -202,7 +202,7 @@
      "type": "joker"
     }
    ],
-   "fetched": 1798467419,
+   "fetched": 1798497081,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/joker"
@@ -332,7 +332,7 @@
      "type": "rojdenden"
     }
    ],
-   "fetched": 1798467422,
+   "fetched": 1798497084,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/rojdenden"
@@ -416,7 +416,7 @@
      "type": "zodiak"
     }
    ],
-   "fetched": 1798467424,
+   "fetched": 1798497086,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/zodiak"
@@ -510,7 +510,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1798467426,
+   "fetched": 1798497089,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/13t1"
@@ -588,7 +588,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1798467429,
+   "fetched": 1798497091,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/12t1"
@@ -652,7 +652,7 @@
      "type": "toto1"
     }
    ],
-   "fetched": 1798467431,
+   "fetched": 1798497094,
    "draw": 102,
    "draw_date": "2026-12-27",
    "source_url": "https://info.toto.bg/results/10t1"
