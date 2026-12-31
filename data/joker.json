@@ -1,38 +1,38 @@
 {
   "game": "joker",
-  "title": "Тираж 102 - 27.12.2026",
+  "title": "Тираж 103 - 31.12.2026",
   "drawings": [
     {
       "numbers": [
-        "2",
-        "5",
-        "3"
+        "8",
+        "0",
+        "6"
       ],
       "positions": [
         "5",
-        "6",
-        "7"
+        "8",
+        "9"
       ],
       "jackpot": "Спечелен",
       "winnings": [
         {
           "label": "3 числа",
-          "count": "13",
-          "amount": "3 456.10 euro",
-          "total": "44 929.30 euro"
+          "count": "17",
+          "amount": "3 381.60 euro",
+          "total": "57 487.20 euro"
         },
         {
           "label": "2 числа",
-          "count": "2240",
-          "amount": "20.10 euro",
-          "total": "45 024.00 euro"
+          "count": "3148",
+          "amount": "18.30 euro",
+          "total": "57 608.40 euro"
         }
       ],
       "type": "joker"
     }
   ],
-  "fetched": 1798497081,
-  "draw": 102,
-  "draw_date": "2026-12-27",
+  "fetched": 1798761028,
+  "draw": 103,
+  "draw_date": "2026-12-31",
   "source_url": "https://info.toto.bg/results/joker"
 }

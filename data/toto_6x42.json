@@ -1,17 +1,17 @@
 {
   "game": "6x42",
-  "title": "Тираж 102 - 27.12.2026",
+  "title": "Тираж 103 - 31.12.2026",
   "drawings": [
     {
       "numbers": [
-        "8",
-        "14",
-        "25",
-        "26",
-        "36",
-        "41"
+        "11",
+        "16",
+        "32",
+        "35",
+        "37",
+        "42"
       ],
-      "jackpot": "694 934.31 euro",
+      "jackpot": "733 537.92 euro",
       "winnings": [
         {
           "label": "6 числа",
@@ -21,28 +21,28 @@
         },
         {
           "label": "5 числа",
-          "count": "8",
-          "amount": "2 378.70 euro",
-          "total": "19 029.60 euro"
+          "count": "3",
+          "amount": "8 042.50 euro",
+          "total": "24 127.50 euro"
         },
         {
           "label": "4 числа",
-          "count": "381",
-          "amount": "50.00 euro",
-          "total": "19 050.00 euro"
+          "count": "626",
+          "amount": "38.50 euro",
+          "total": "24 101.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "5980",
-          "amount": "4.60 euro",
-          "total": "27 508.00 euro"
+          "count": "9100",
+          "amount": "3.80 euro",
+          "total": "34 580.00 euro"
         }
       ],
       "type": "standard"
     }
   ],
-  "fetched": 1798497077,
-  "draw": 102,
-  "draw_date": "2026-12-27",
+  "fetched": 1798761023,
+  "draw": 103,
+  "draw_date": "2026-12-31",
   "source_url": "https://info.toto.bg/results/6x42"
 }

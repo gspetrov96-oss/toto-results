@@ -1,16 +1,16 @@
 {
   "game": "zodiak",
-  "title": "Тираж 102 - 27.12.2026",
+  "title": "Тираж 103 - 31.12.2026",
   "drawings": [
     {
       "numbers": [
-        "7",
-        "13",
-        "35",
-        "36",
-        "43"
+        "18",
+        "31",
+        "34",
+        "44",
+        "47"
       ],
-      "zodia": "9",
+      "zodia": "10",
       "jackpot": "1 500 000.00 euro",
       "winnings": [
         {
@@ -27,9 +27,9 @@
         },
         {
           "label": "4 числа + 1 зодия",
-          "count": "0",
-          "amount": "0.00 euro",
-          "total": "0.00 euro"
+          "count": "2",
+          "amount": "3 000.00 euro",
+          "total": "6 000.00 euro"
         },
         {
           "label": "4 числа",
@@ -39,46 +39,46 @@
         },
         {
           "label": "3 числа + 1 зодия",
-          "count": "49",
+          "count": "43",
           "amount": "60.00 euro",
-          "total": "2 940.00 euro"
+          "total": "2 580.00 euro"
         },
         {
           "label": "3 числа",
-          "count": "470",
+          "count": "368",
           "amount": "6.00 euro",
-          "total": "2 820.00 euro"
+          "total": "2 208.00 euro"
         },
         {
           "label": "2 числа + зодия",
-          "count": "613",
+          "count": "544",
           "amount": "3.00 euro",
-          "total": "1 839.00 euro"
+          "total": "1 632.00 euro"
         },
         {
           "label": "1 число + зодия",
-          "count": "2808",
+          "count": "3139",
           "amount": "1.00 euro",
-          "total": "2 808.00 euro"
+          "total": "3 139.00 euro"
         },
         {
           "label": "2 числа",
-          "count": "6268",
+          "count": "5581",
           "amount": "0.50 euro",
-          "total": "3 134.00 euro"
+          "total": "2 790.50 euro"
         },
         {
           "label": "1 зодия",
-          "count": "4330",
+          "count": "5548",
           "amount": "0.60 euro",
-          "total": "2 598.00 euro"
+          "total": "3 328.80 euro"
         }
       ],
       "type": "zodiak"
     }
   ],
-  "fetched": 1798497086,
-  "draw": 102,
-  "draw_date": "2026-12-27",
+  "fetched": 1798761032,
+  "draw": 103,
+  "draw_date": "2026-12-31",
   "source_url": "https://info.toto.bg/results/zodiak"
 }
